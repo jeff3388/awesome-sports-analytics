@@ -115,6 +115,7 @@ PER = (FGM × 85.910 + Stl × 53.897 + 3PM × 51.757 + FTM × 46.845
 | [fivethirtyeight/data](https://github.com/fivethirtyeight/data) | Dataset | Cleaned historical ELO ratings, match predictions, and model outputs across multiple sports. |
 | [pinnacle-api Python](https://github.com/Migweld/pinnacle-api) | Python Lib | Unofficial wrapper for Pinnacle's efficient market odds. Market odds as a calibration signal. |
 | [ClubElo](http://clubelo.com/) | Data API | Club ELO ratings for 600+ European clubs back to 1939. Free CSV exports. |
+| [Footalytics](https://footalytics.farvor.com/) | Platform | AI football predictions from a Dixon-Coles Poisson model with Elo-style ratings, locked before kickoff and graded in a public accuracy ledger. |
 
 **Poisson match model (core equations):**
 
