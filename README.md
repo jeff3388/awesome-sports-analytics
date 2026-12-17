@@ -346,6 +346,7 @@ DER (Daily Energy Requirement):
 | [USDA FoodData Central](https://fdc.nal.usda.gov/download-foods.html) | Nutrition | 2M+ foods | Public Domain |
 | [Open Food Facts](https://world.openfoodfacts.org/data) | Nutrition | 2.8M products | CC-BY-SA |
 | [Strava Segment Data](https://developers.strava.com/docs/reference/) | Cycling | API | Rate-limited free |
+| [IPL Auction Dataset 2018–2027](https://github.com/iplt20players/ipl-auction-dataset) | Cricket | 2,237 player-seasons, 1,944 auction bids | CC-BY 4.0 |
 
 ---
 
