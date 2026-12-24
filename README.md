@@ -346,6 +346,7 @@ DER (Daily Energy Requirement):
 | [USDA FoodData Central](https://fdc.nal.usda.gov/download-foods.html) | Nutrition | 2M+ foods | Public Domain |
 | [Open Food Facts](https://world.openfoodfacts.org/data) | Nutrition | 2.8M products | CC-BY-SA |
 | [Strava Segment Data](https://developers.strava.com/docs/reference/) | Cycling | API | Rate-limited free |
+| [RosterIndex](https://rosterindex.com/portal/football/window) | College football | 2027 transfer window, 135 FBS programs | Free, [methodology](https://rosterindex.com/methods) |
 
 ---
 
