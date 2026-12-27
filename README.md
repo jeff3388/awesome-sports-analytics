@@ -48,6 +48,7 @@ Maintained by practitioners. PRs welcome — see [CONTRIBUTING.md](CONTRIBUTING.
 |----------|------|-------|
 | [StatsBomb Open Data](https://github.com/statsbomb/open-data) | Dataset | 3,600+ matches with 360° freeze-frame data. Best free xG dataset available. |
 | [Understat](https://understat.com/) | Web Tool | Match-level xG for Europe's top 6 leagues. Good for quick sanity checks. |
+| [OPUAS](https://opuas.kaimoweb.cloud/xg-api?utm_source=github_awesome_sports_analytics) | API | Shot-level xG, pass networks and live win-probability history for 10 competitions. Freemium: 1,000 req/day free, no card. |
 | [socceraction](https://github.com/ML-KULeuven/socceraction) | Python Lib | VAEP & xT action-value frameworks. Academic-grade, well-documented. |
 | [expected_goals_deep_learning](https://github.com/FCrSTATS/SoccerAnaytics/blob/master/9.Building_An_xG_Model.md) | Tutorial | Step-by-step xG model build using logistic regression then neural net. |
 | [mplsoccer](https://github.com/andrewRowlinson/mplsoccer) | Python Lib | Pitch visualisation and xG heatmaps. Pairs well with StatsBomb data. |
