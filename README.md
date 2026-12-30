@@ -134,6 +134,7 @@ P(draw)  = Σ P(home = k) × P(away = k), k=0..∞
 | [Pinnacle's Betting Resources](https://www.pinnacle.com/en/betting-articles/educational) | Articles | Genuinely educational content on closing line value (CLV), variance, and market efficiency. |
 | [Bet Labs Sports](https://www.betlabssports.com/) | Tool | Historical trend analysis tool. Useful for hypothesis generation before building models. |
 | WinSport Betting Probability Calculators | Calculator | Tools for computing implied probability from decimal/fractional odds, expected value, and handicap adjustments. |
+| [Football Data Picks Tools](https://footballdatapicks.com/en/tools/) | Calculator | Free Kelly, EV, odds-conversion and corners-probability calculators in six languages; probabilities labelled as model estimates. |
 
 **Kelly Criterion:**
 
