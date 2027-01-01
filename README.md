@@ -162,6 +162,7 @@ EV = (p_win × profit) - (p_lose × stake)
 | [OpenLigaDB](https://www.openligadb.de/) | API | German football open data API. JSON, free, no auth required. |
 | [Sportradar Free Trial](https://developer.sportradar.com/) | Commercial API | Professional-grade feeds. Trial useful for building connectors. |
 | [Kaggle — European Soccer Database](https://www.kaggle.com/datasets/hugomathien/soccer) | Dataset | 25k+ matches from 11 European leagues with betting odds, 2008–2016. |
+| [PaceVault](https://pacevault.dev) | API | Historical basketball line history at decision points (open/pre-close/halftime), 40+ competitions, free 306-game sample + trial key, MCP + REST. |
 
 ---
 
