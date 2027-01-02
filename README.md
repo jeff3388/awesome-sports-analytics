@@ -343,6 +343,7 @@ DER (Daily Energy Requirement):
 | [Retrosheet Baseball](https://www.retrosheet.org/) | Baseball | 1871–present | Free non-commercial |
 | [NHL Play-by-Play API](https://gitlab.com/dword4/nhlapi) | Ice Hockey | Real-time | Unofficial/Free |
 | [SkillCorner Open Data](https://github.com/SkillCorner/opendata) | Football | 9 matches (tracking) | CC-BY-NC |
+| [Saturday Intelligence College Football Research](https://github.com/SaturdayIntelligence/college-football-research) | American Football (NCAA) | 2,068 records, 7 CSVs | CC-BY-NC |
 | [USDA FoodData Central](https://fdc.nal.usda.gov/download-foods.html) | Nutrition | 2M+ foods | Public Domain |
 | [Open Food Facts](https://world.openfoodfacts.org/data) | Nutrition | 2.8M products | CC-BY-SA |
 | [Strava Segment Data](https://developers.strava.com/docs/reference/) | Cycling | API | Rate-limited free |
